@@ -1,0 +1,77 @@
+{
+  "task": "Migrazione al rig universale BrickStudio (rig_brickstudio_adult_v001)",
+  "date": "2026-12-30",
+  "source_master": "Assets/Characters/Adult/Classic_v003/Character_Classic_v003.blend",
+  "source_animations": [
+    "Assets/Rigs/Animations/Minifig_Separate_v002/Character_Walk.blend",
+    "Assets/Rigs/Animations/Minifig_Separate_v002/Character_Run.blend"
+  ],
+  "method": "Tools/migrate_rig_library.py in processo Blender separato (nessuna rigenerazione del movimento; campionamento matrici pivot -> ossa)",
+  "outputs": {
+    "rig": "Assets/Rigs/Universal_v001/Adult.blend",
+    "walk_action": "Assets/Animations/Adult/Walk_v001.blend (BrickStudio_Adult_Walk_v001)",
+    "run_action": "Assets/Animations/Adult/Run_v001.blend (BrickStudio_Adult_Run_v001)"
+  },
+  "numeric_migration_report": {
+    "walk": {
+      "max_bone_matrix_error": 1.94e-07,
+      "max_geometry_error_mm": 8.7e-06,
+      "min_foot_z_mm": -0.325
+    },
+    "run": {
+      "max_bone_matrix_error": 1.97e-07,
+      "max_geometry_error_mm": 8.3e-06,
+      "min_foot_z_mm": -0.319
+    }
+  },
+  "live_scene_qa": {
+    "characters": 1,
+    "armature": "RIG_Adult_v001",
+    "bones": [
+      "ROOT",
+      "hips",
+      "torso",
+      "head",
+      "arm.L",
+      "hand.L",
+      "arm.R",
+      "hand.R",
+      "leg.L",
+      "leg.R"
+    ],
+    "mesh_children": 17,
+    "walk_f7_leg_deg": 22.0,
+    "walk_worst_foot_z_mm": -0.325,
+    "walk_loop_seam_ok": true,
+    "run_worst_foot_z_mm": -0.319,
+    "run_loop_seam_ok": true,
+    "actions_in_file": [
+      "BrickStudio_Adult_Walk_v001",
+      "BrickStudio_Adult_Run_v001"
+    ],
+    "active_action": "BrickStudio_Adult_Walk_v001",
+    "fake_user_both": true
+  },
+  "visual_qa_views": [
+    "rig_front.png",
+    "rig_three_quarter.png",
+    "rig_side.png"
+  ],
+  "catalog": {
+    "new_draft_entries": [
+      "rig_brickstudio_adult_v001",
+      "anim_brickstudio_adult_walk_v001",
+      "anim_brickstudio_adult_run_v001"
+    ],
+    "approved_sources_retained": [
+      "char_assembly_adult_v003",
+      "anim_minifig_walk_v002",
+      "anim_minifig_run_v002"
+    ],
+    "total_assets": 30
+  },
+  "status": "approved - approvato dall'utente il 2026-12-30 (rig universale + Walk + Run)",
+  "note": "Geometria, proporzioni, materiali, pivot e movimento originali preservati; le due Action sono selezionabili dalla tendina Action sulla stessa armatura.",
+  "catalog_status": "approved",
+  "qa_report_location": "Assets/Rigs/Universal_v001/qa/ (Git-tracked)"
+}

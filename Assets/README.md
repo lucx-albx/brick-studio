@@ -1,0 +1,2 @@
+# Libreria modulare
+Parts, Characters, Materials, Faces, Rigs, Animations ed Environments sono destinazioni dei master dopo approvazione. Staging contiene candidati ancora da verificare. CATALOG.json indica percorsi relativi alla root progetto, collection, tipo e stato. Non considerare una parte approved solo perché il file esiste. Non sovrascrivere un master; creare una versione nuova. Non usare vecchie quote da immagini se contrastano con Standards/geometry.json.

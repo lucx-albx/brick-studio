@@ -1,0 +1,324 @@
+{
+  "adult": {
+    "figure_count": {
+      "requested": 1,
+      "actual": 1,
+      "requested_age": "adult",
+      "actual_ages": [
+        "adult"
+      ],
+      "pass": true
+    },
+    "figures": [
+      {
+        "name": "adult/ROOT",
+        "age": "adult",
+        "bounds_mm": [
+          [
+            -11.75,
+            -5.516,
+            0.0
+          ],
+          [
+            11.75,
+            5.5,
+            40.0
+          ]
+        ],
+        "height_mm": 40.0,
+        "expected_height_mm": 40.0,
+        "height_pass": true,
+        "floor_pass": true
+      }
+    ],
+    "arm_profile_checks": [
+      {
+        "figure": "adult",
+        "side": "L",
+        "shoulder_xy_mm": [
+          0.5962,
+          0.1963
+        ],
+        "elbow_xy_mm": [
+          3.2584,
+          2.2123
+        ],
+        "cuff_xy_mm": [
+          4.0,
+          -0.65
+        ],
+        "pass": true
+      },
+      {
+        "figure": "adult",
+        "side": "R",
+        "shoulder_xy_mm": [
+          -0.5962,
+          0.1963
+        ],
+        "elbow_xy_mm": [
+          -3.2584,
+          2.2123
+        ],
+        "cuff_xy_mm": [
+          -4.0,
+          -0.65
+        ],
+        "pass": true
+      }
+    ],
+    "wrist_checks": [
+      {
+        "figure": "adult",
+        "side": "L",
+        "cuff_z_mm": 0.8,
+        "clamp_top_mm": 0.6,
+        "clearance_mm": 0.2,
+        "sleeve_clamp_triangle_overlaps": 0,
+        "sleeve_stem_triangle_overlaps": 0,
+        "bore_depth_probes_mm": [
+          1.85,
+          1.85,
+          1.85,
+          1.85,
+          1.85
+        ],
+        "pass": true
+      },
+      {
+        "figure": "adult",
+        "side": "R",
+        "cuff_z_mm": 0.8,
+        "clamp_top_mm": 0.6,
+        "clearance_mm": 0.2,
+        "sleeve_clamp_triangle_overlaps": 0,
+        "sleeve_stem_triangle_overlaps": 0,
+        "bore_depth_probes_mm": [
+          1.85,
+          1.85,
+          1.85,
+          1.85,
+          1.85
+        ],
+        "pass": true
+      }
+    ],
+    "warnings": []
+  },
+  "child": {
+    "figure_count": {
+      "requested": 1,
+      "actual": 1,
+      "requested_age": "child",
+      "actual_ages": [
+        "child"
+      ],
+      "pass": true
+    },
+    "figures": [
+      {
+        "name": "child/ROOT",
+        "age": "child",
+        "bounds_mm": [
+          [
+            -11.75,
+            -5.516,
+            0.0
+          ],
+          [
+            11.75,
+            5.5,
+            35.6
+          ]
+        ],
+        "height_mm": 35.6,
+        "expected_height_mm": 35.6,
+        "height_pass": true,
+        "floor_pass": true
+      }
+    ],
+    "arm_profile_checks": [
+      {
+        "figure": "child",
+        "side": "L",
+        "shoulder_xy_mm": [
+          0.5962,
+          0.1963
+        ],
+        "elbow_xy_mm": [
+          3.2584,
+          2.2123
+        ],
+        "cuff_xy_mm": [
+          4.0,
+          -0.65
+        ],
+        "pass": true
+      },
+      {
+        "figure": "child",
+        "side": "R",
+        "shoulder_xy_mm": [
+          -0.5962,
+          0.1963
+        ],
+        "elbow_xy_mm": [
+          -3.2584,
+          2.2123
+        ],
+        "cuff_xy_mm": [
+          -4.0,
+          -0.65
+        ],
+        "pass": true
+      }
+    ],
+    "wrist_checks": [
+      {
+        "figure": "child",
+        "side": "L",
+        "cuff_z_mm": 0.8,
+        "clamp_top_mm": 0.6,
+        "clearance_mm": 0.2,
+        "sleeve_clamp_triangle_overlaps": 0,
+        "sleeve_stem_triangle_overlaps": 0,
+        "bore_depth_probes_mm": [
+          1.85,
+          1.85,
+          1.85,
+          1.85,
+          1.85
+        ],
+        "pass": true
+      },
+      {
+        "figure": "child",
+        "side": "R",
+        "cuff_z_mm": 0.8,
+        "clamp_top_mm": 0.6,
+        "clearance_mm": 0.2,
+        "sleeve_clamp_triangle_overlaps": 0,
+        "sleeve_stem_triangle_overlaps": 0,
+        "bore_depth_probes_mm": [
+          1.85,
+          1.85,
+          1.85,
+          1.85,
+          1.85
+        ],
+        "pass": true
+      }
+    ],
+    "warnings": []
+  },
+  "negative_old_v002": {
+    "figure_count": {
+      "requested": 1,
+      "actual": 1,
+      "requested_age": "adult",
+      "actual_ages": [
+        "adult"
+      ],
+      "pass": true
+    },
+    "figures": [
+      {
+        "name": "adult/ROOT",
+        "age": "adult",
+        "bounds_mm": [
+          [
+            -11.75,
+            -5.516,
+            0.0
+          ],
+          [
+            11.75,
+            5.5,
+            40.0
+          ]
+        ],
+        "height_mm": 40.0,
+        "expected_height_mm": 40.0,
+        "height_pass": true,
+        "floor_pass": true
+      }
+    ],
+    "arm_profile_checks": [
+      {
+        "figure": "adult",
+        "side": "L",
+        "shoulder_xy_mm": [
+          0.5392,
+          0.0891
+        ],
+        "elbow_xy_mm": [
+          2.5847,
+          -0.2873
+        ],
+        "cuff_xy_mm": [
+          4.0,
+          -0.65
+        ],
+        "pass": false
+      },
+      {
+        "figure": "adult",
+        "side": "R",
+        "shoulder_xy_mm": [
+          -0.5392,
+          0.0891
+        ],
+        "elbow_xy_mm": [
+          -2.5847,
+          -0.2873
+        ],
+        "cuff_xy_mm": [
+          -4.0,
+          -0.65
+        ],
+        "pass": false
+      }
+    ],
+    "wrist_checks": [
+      {
+        "figure": "adult",
+        "side": "L",
+        "cuff_z_mm": 0.8,
+        "clamp_top_mm": 0.6,
+        "clearance_mm": 0.2,
+        "sleeve_clamp_triangle_overlaps": 0,
+        "sleeve_stem_triangle_overlaps": 0,
+        "bore_depth_probes_mm": [
+          1.85,
+          1.85,
+          1.85,
+          1.85,
+          1.85
+        ],
+        "pass": true
+      },
+      {
+        "figure": "adult",
+        "side": "R",
+        "cuff_z_mm": 0.8,
+        "clamp_top_mm": 0.6,
+        "clearance_mm": 0.2,
+        "sleeve_clamp_triangle_overlaps": 0,
+        "sleeve_stem_triangle_overlaps": 0,
+        "bore_depth_probes_mm": [
+          1.85,
+          1.85,
+          1.85,
+          1.85,
+          1.85
+        ],
+        "pass": true
+      }
+    ],
+    "warnings": [
+      "adult/arm.L V profile too straight or narrow",
+      "adult/arm.R V profile too straight or narrow"
+    ]
+  },
+  "scope": "Blender 4.3.2. Adult and child generated independently. Old v002 test rejected: nearly straight arms failed elbow thresholds but had correct wrists. Neutral pose only; no full animation clearance or user-PC test."
+}

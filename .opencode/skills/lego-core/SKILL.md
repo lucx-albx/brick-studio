@@ -1,0 +1,12 @@
+---
+name: lego-core
+description: Gestisci progetti Blender MCP in stile mattoncini, ricerca e riuso asset, quote comuni, versioni e scene originali. Carica per ogni richiesta di modellazione o modifica.
+---
+
+# Workflow progetto
+1. Individua root e leggi Standards/geometry.json, ASSET_CONTRACT.md, ARM_REFERENCE.md, HAND_REFERENCE.md, AGENTS.md. Leggi Assets/CATALOG.json; integra eventuali nuovi ID da Assets/Staging/ArmResearch_v004/catalog_patch.json e Assets/Staging/HandResearch_v005/catalog_patch.json senza sostituire righe personalizzate o approvate. Usa char_hand_c_grip_v002 per nuove figure, mantenendo braccia v004. Identifica se la richiesta riguarda un master, una variante, un assemblaggio o una scena. Fissa ambito, conteggio richiesto e tipo adulto/bambino; un solo personaggio adulto per richiesta generica, un solo bambino se specificato. Non aggiungere confronti non richiesti.
+2. Ispeziona Blender tramite MCP: versione, file corrente, oggetti e collection, materiali. Non svuotare né sostituire una scena utente. Registra il piano di operazioni e le misure derivate; se manca un dato visuale, usa lo standard per proporzioni invece di inventare le quote.
+3. Cerca asset per ID/categoria/tag/stato, quindi verifica che il file esista e che i socket siano compatibili. Append collection ASSET__id; se duplichi, condividi mesh salvo motivo esplicito, usa materiale a livello oggetto oppure copia mesh per la variante.
+4. Non usare il vecchio template comparativo per produrre una figura singola. Se un asset ha revisione nota difettosa, non riusarlo alla cieca: preferisci la revisione corretta approvata o candidata in Work. Se manca geometria, usa lego-precision-modeling o lego-character-modeling/lego-brick-building. Intervieni su una parte alla volta e salva file di prova separati, non cambiare master approved.
+5. Conta i nuovi personaggi rispetto all'inventario iniziale. Il conteggio richiesto è bloccante anche per oggetti nascosti. Ripristina gli extra generati dal task, conserva ogni oggetto preesistente non bersaglio. Esegui QA e mostra evidenze. Scrivi percorso e stato effettivo nel catalogo; nuova versione se modificata. I master approvati non devono risiedere in Work; spostali mediante copia verificata in Assets e aggiornamento mirato del path. Se richiesto rig/animazione, leggi RIG_CONTRACT.md e riusa Action e scheletro. Un candidato diviene approved solo con approvazione utente.
+6. Termina con elenco di parti riusate, create, problemi residui, stato e percorso; nessuna affermazione di perfezione senza evidence.

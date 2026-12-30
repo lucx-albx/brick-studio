@@ -1,0 +1,18 @@
+---
+name: lego-precision-modeling
+description: Costruisci mesh precise con bpy, profili radiali, sezioni sweep, estrusione, bevel, booleane e controllo proporzioni; correggi geometrie troppo primitive.
+---
+
+# Modellazione di precisione
+- Prima di bpy, estrai dal JSON quote e attacchi; definisci bounding box locale e profilo 2D di ogni parte. 1 mm = 0.001 BU. Lavora con valori mm leggibili, converti alla creazione vertici.
+- Lathe: profilo (r,z) controllato, 64 o più segmenti su pezzi circolari principali; anse superiori/inf. con più campioni; connetti anelli e tappa estremi; verifica normali esterne. Non usare cubo bevel per una testa cilindrica.
+- Trapezoide: crea 8 vertici da rettangoli inferiori/superiori con larghezze e profondità diverse; raccorda spigoli 0.15–0.35 mm secondo scala, non rendere il torso una scatola.
+- Sweep generale: campiona una centerline con sezioni circolari/ellittiche e densità adeguata; evita curvature multiple, scalini, gonfiamenti e twist. Specchia X dei dati, non lasciare scale negativa.
+- **Braccio classico v004 — singolo gomito moderato**. Riusa direttamente `arm_v004_socket()` in Tools/build_starter.py, non un nuovo sweep improvisato. Quote in geometry.json, fonti in ARM_REFERENCE.md. Vista laterale: upper inclinato indietro 15–33°, lower in avanti 13–30°, cambio di direzione 34–54° (target 45°), non un angolo acuto o una V esagerata. Il gomito ha un unico fillet tangente morbido, max Y centrolinea 0.85–1.75 mm, |X| al gomito almeno 2.35 mm, spalla compatta e taper graduale. Vista frontale: apertura moderata, non torcere il profilo né fare una S. Specchia X per destra. Rifiuta v001/v002/v003.
+- **Polso/manica**: allinea il cuff al vettore stem_axis_left normalizzato (X specchiato per destra), cioè alla tangente del segmento inferiore verso la spalla. Assegna alla mano una quaternion che allinea il suo +Z locale al vettore. Il cuff è un anello piano normale a tale asse inclinato, NON orizzontale in assi mondo. Distanze lungo asse dal pivot: cuff +0.80 mm, raggio esterno 1.55, interno 1.20, fondo cieco +1.85; stelo raggio 1.10 e top +1.62; clamp top +0.60, gap 0.20 (min 0.10). Anello saldato topologicamente, niente mesh rossa sul C-grip. Non spostare il pivot mano.
+- Verifica in silhouette laterale e frontale, con close-up spalla e polso: se la mesh arm è ondulata/storta o presenta un dente/punta di manica sulla mano, blocca la consegna anche se i numeri globali sono corretti. Registra gap e intersezioni valutate.
+- C-grip v002: settore anulare con apertura reale e bordo arrotondato; usa hand_arc() e HAND_REFERENCE.md. Estrudi solo clamp lungo Y locale a profondità 4.0 mm, centro Y -0.20 mm; diametro esterno 4.8, interno 2.8, apertura 100°, Z centro -1.8, bevel 0.16 mm invariati. Mantieni stelo, asse e pivot originali. Non scalare l’intera mano, non alterare braccia v004.
+- Gambe: estrudi un profilo laterale Y/Z con curva d'anca, tibia e piede sporgente; larghezza da standard. Il piede è integrato, non deformato da un semplice cubo.
+- Booleane solo dove servono cavità; prima controlla cutter e risultato, applica su copia. Per oggetti piccoli, imposta merge distance e bevel in metri coerenti; non usare valori predefiniti giganti. Normali ricalcolate, scale applicata, shading liscio su superfici curve, hard edges/weighted normals dove utile.
+- Vedi Tools/build_starter.py per helper lathe, arm_v004_socket, sweep, settore anulare e bevel. Per nuovi classici riusa esattamente il profilo v004 del generatore e la posa mano associata; non sostituire il sweep con un tubo generico. Verifica geometria e misure.
+- Misura dimensioni e pivot prima di passare al pezzo successivo; screenshot confronto. Due tentativi mirati max, poi chiedi.

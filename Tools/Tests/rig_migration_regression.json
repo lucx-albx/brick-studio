@@ -1,0 +1,35 @@
+{
+  "test_environment": "Blender 4.3.2, synthetic fixture using v005 standard geometry and equivalent pivot motion defined in submitted scripts; NOT user Blender 5.3 source files.",
+  "numeric_result": {
+    "Walk": {
+      "source": "Assets/Rigs/Animations/Minifig_Separate_v002/Character_Walk.blend",
+      "action": "BrickStudio_Adult_Walk_v001",
+      "fps": 24,
+      "frames": [
+        1,
+        24
+      ],
+      "closing_key": 25,
+      "max_bone_matrix_error": 1.9371509552001953e-07,
+      "max_sampled_geometry_error_mm": 8.71483575190087e-06,
+      "min_foot_z_mm": -0.32542645931243896
+    },
+    "Run": {
+      "source": "Assets/Rigs/Animations/Minifig_Separate_v002/Character_Run.blend",
+      "action": "BrickStudio_Adult_Run_v001",
+      "fps": 24,
+      "frames": [
+        1,
+        16
+      ],
+      "closing_key": 17,
+      "max_bone_matrix_error": 1.9744038581848145e-07,
+      "max_sampled_geometry_error_mm": 8.33000234328132e-06,
+      "min_foot_z_mm": -0.3191335126757622
+    }
+  },
+  "action_only_append_test": "PASS Walk BrickStudio_Adult_Walk_v001 22.000003458117927 degrees, objects unchanged: 18\nPASS Run BrickStudio_Adult_Run_v001 30.000007665015225 degrees, objects unchanged: 18",
+  "actual_user_source_header": "BLENDER17-01v0503",
+  "actual_user_file_test": "Not opened; local Blender 4.3.2 cannot read newer format. Run migration in user Blender 5.3; do not claim passed until local report and visual QA.",
+  "approved_master_relocation_sha256": "92b58451114a9279683cfaa396024ebff812c8bcc88bfea55417cd452ffd631d"
+}

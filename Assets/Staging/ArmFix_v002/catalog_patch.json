@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "standard": "BrickStudio-v1",
+  "assets": [
+    {
+      "id": "char_arm_l_v002",
+      "role": "arm.L",
+      "status": "draft",
+      "version": 2,
+      "collection": "ASSET__char_arm_l_v002",
+      "file": "Assets/Staging/ArmFix_v002/Characters/Arms/char_arm_l_v002.blend",
+      "supersedes_candidate": "char_arm_l_v001",
+      "wrist_profile_revision": 2,
+      "note": "Revised shoulder profile; recessed socket, flat cuff, unchanged pivots."
+    },
+    {
+      "id": "char_arm_r_v002",
+      "role": "arm.R",
+      "status": "draft",
+      "version": 2,
+      "collection": "ASSET__char_arm_r_v002",
+      "file": "Assets/Staging/ArmFix_v002/Characters/Arms/char_arm_r_v002.blend",
+      "supersedes_candidate": "char_arm_r_v001",
+      "wrist_profile_revision": 2,
+      "note": "Revised shoulder profile; recessed socket, flat cuff, unchanged pivots."
+    }
+  ],
+  "merge_policy": "Add new IDs only. Do not overwrite or remove existing records. Draft, pending user approval."
+}

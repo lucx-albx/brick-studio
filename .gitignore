@@ -1,0 +1,62 @@
+# LEGO Studio — Blender / OpenCode
+# Conservare Assets (incluso Staging), Scenes, Episodes, References,
+# Standards, Tools, AGENTS.md e .opencode/skills nel repository.
+
+# Backup e file temporanei di Blender
+*.blend[0-9]*
+*.blend~
+*.blend@
+*.blend.tmp
+
+# Generazioni temporanee, test e QA di lavoro
+/Work/*
+!/Work/.gitkeep
+!/Work/Generated/
+/Work/Generated/*
+!/Work/Generated/.gitkeep
+!/Work/QA/
+/Work/QA/*
+!/Work/QA/.gitkeep
+
+# Esportazioni riproducibili (GLB, FBX, video, render finali)
+/Exports/*
+!/Exports/.gitkeep
+
+# Pacchetti di aggiornamento scaricati e istruzioni obsolete
+/LEGO_Studio_Update_*.zip
+/LEGO_Studio_Template.zip
+/README_UPDATE_*.md
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Dipendenze e cache locali di OpenCode
+node_modules/
+/.opencode/cache/
+/.opencode/logs/
+/.opencode/node_modules/
+
+# Credenziali e configurazione privata
+.env
+.env.*
+!.env.example
+!.env.template
+*.local.json
+
+# Cache di Godot (se aggiunto in futuro)
+.godot/
+.mono/
+
+# File temporanei, log e metadati del sistema
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "standard": "BrickStudio-v1",
+  "assets": [
+    {
+      "id": "char_arm_l_v003",
+      "role": "arm.L",
+      "status": "draft",
+      "version": 3,
+      "collection": "ASSET__char_arm_l_v003",
+      "file": "Assets/Staging/ArmProfile_v003/Characters/Arms/char_arm_l_v003.blend",
+      "supersedes_candidate": "char_arm_l_v002",
+      "wrist_profile_revision": 2,
+      "arm_profile_revision": 3,
+      "note": "Classic visibly bent V elbow; rear/outward elbow, forward lower segment. Recessed socket, flat cuff, unchanged pivots."
+    },
+    {
+      "id": "char_arm_r_v003",
+      "role": "arm.R",
+      "status": "draft",
+      "version": 3,
+      "collection": "ASSET__char_arm_r_v003",
+      "file": "Assets/Staging/ArmProfile_v003/Characters/Arms/char_arm_r_v003.blend",
+      "supersedes_candidate": "char_arm_r_v002",
+      "wrist_profile_revision": 2,
+      "arm_profile_revision": 3,
+      "note": "Classic visibly bent V elbow; rear/outward elbow, forward lower segment. Recessed socket, flat cuff, unchanged pivots."
+    }
+  ],
+  "merge_policy": "Add v003 IDs only. Do not remove or overwrite existing records; v001/v002 superseded for classic arm silhouette in new builds. Draft pending user approval."
+}

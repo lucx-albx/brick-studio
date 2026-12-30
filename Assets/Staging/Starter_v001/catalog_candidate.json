@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "standard": "BrickStudio-v1",
+  "assets": [
+    {
+      "id": "char_head_classic_v001",
+      "role": "head",
+      "status": "draft",
+      "version": 1,
+      "collection": "ASSET__char_head_classic_v001",
+      "file": "Assets/Staging/Starter_v001/Characters/Heads/char_head_classic_v001.blend"
+    },
+    {
+      "id": "char_torso_classic_v001",
+      "role": "torso",
+      "status": "draft",
+      "version": 1,
+      "collection": "ASSET__char_torso_classic_v001",
+      "file": "Assets/Staging/Starter_v001/Characters/Torsos/char_torso_classic_v001.blend"
+    },
+    {
+      "id": "char_arm_l_v001",
+      "role": "arm.L",
+      "status": "draft",
+      "version": 1,
+      "collection": "ASSET__char_arm_l_v001",
+      "file": "Assets/Staging/Starter_v001/Characters/Arms/char_arm_l_v001.blend"
+    },
+    {
+      "id": "char_arm_r_v001",
+      "role": "arm.R",
+      "status": "draft",
+      "version": 1,
+      "collection": "ASSET__char_arm_r_v001",
+      "file": "Assets/Staging/Starter_v001/Characters/Arms/char_arm_r_v001.blend"
+    },
+    {
+      "id": "char_hand_c_grip_v001",
+      "role": "hand",
+      "status": "draft",
+      "version": 1,
+      "collection": "ASSET__char_hand_c_grip_v001",
+      "file": "Assets/Staging/Starter_v001/Characters/Hands/char_hand_c_grip_v001.blend"
+    },
+    {
+      "id": "char_hips_classic_v001",
+      "role": "hips",
+      "status": "draft",
+      "version": 1,
+      "collection": "ASSET__char_hips_classic_v001",
+      "file": "Assets/Staging/Starter_v001/Characters/Hips/char_hips_classic_v001.blend"
+    },
+    {
+      "id": "char_leg_adult_v001",
+      "role": "leg.adult",
+      "status": "draft",
+      "version": 1,
+      "collection": "ASSET__char_leg_adult_v001",
+      "file": "Assets/Staging/Starter_v001/Characters/Legs/Adult/char_leg_adult_v001.blend"
+    },
+    {
+      "id": "char_leg_child_v001",
+      "role": "leg.child",
+      "status": "draft",
+      "version": 1,
+      "collection": "ASSET__char_leg_child_v001",
+      "file": "Assets/Staging/Starter_v001/Characters/Legs/Child/char_leg_child_v001.blend"
+    },
+    {
+      "id": "brick_brick_1x1_v001",
+      "role": "brick.1x1",
+      "status": "draft",
+      "version": 1,
+      "collection": "ASSET__brick_brick_1x1_v001",
+      "file": "Assets/Staging/Starter_v001/Bricks/Bricks/brick_brick_1x1_v001.blend",
+      "stud_grid": [
+        1,
+        1
+      ],
+      "nominal_body_height_mm": 9.6
+    },
+    {
+      "id": "brick_brick_1x2_v001",
+      "role": "brick.1x2",
+      "status": "draft",
+      "version": 1,
+      "collection": "ASSET__brick_brick_1x2_v001",
+      "file": "Assets/Staging/Starter_v001/Bricks/Bricks/brick_brick_1x2_v001.blend",
+      "stud_grid": [
+        1,
+        2
+      ],
+      "nominal_body_height_mm": 9.6
+    },
+    {
+      "id": "brick_brick_2x2_v001",
+      "role": "brick.2x2",
+      "status": "draft",
+      "version": 1,
+      "collection": "ASSET__brick_brick_2x2_v001",
+      "file": "Assets/Staging/Starter_v001/Bricks/Bricks/brick_brick_2x2_v001.blend",
+      "stud_grid": [
+        2,
+        2
+      ],
+      "nominal_body_height_mm": 9.6
+    },
+    {
+      "id": "brick_brick_2x4_v001",
+      "role": "brick.2x4",
+      "status": "draft",
+      "version": 1,
+      "collection": "ASSET__brick_brick_2x4_v001",
+      "file": "Assets/Staging/Starter_v001/Bricks/Bricks/brick_brick_2x4_v001.blend",
+      "stud_grid": [
+        2,
+        4
+      ],
+      "nominal_body_height_mm": 9.6
+    },
+    {
+      "id": "brick_plate_2x4_v001",
+      "role": "plate.2x4",
+      "status": "draft",
+      "version": 1,
+      "collection": "ASSET__brick_plate_2x4_v001",
+      "file": "Assets/Staging/Starter_v001/Bricks/Plates/brick_plate_2x4_v001.blend",
+      "stud_grid": [
+        2,
+        4
+      ],
+      "nominal_body_height_mm": 3.2
+    },
+    {
+      "id": "brick_tile_1x2_v001",
+      "role": "tile.1x2",
+      "status": "draft",
+      "version": 1,
+      "collection": "ASSET__brick_tile_1x2_v001",
+      "file": "Assets/Staging/Starter_v001/Bricks/Tiles/brick_tile_1x2_v001.blend",
+      "stud_grid": [
+        1,
+        2
+      ],
+      "nominal_body_height_mm": 3.2
+    }
+  ]
+}

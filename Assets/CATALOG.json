@@ -1,0 +1,403 @@
+{
+  "schema_version": 1,
+  "standard": "BrickStudio-v1",
+  "assets": [
+    {
+      "id": "char_head_classic_v001",
+      "role": "head",
+      "status": "draft",
+      "version": 1,
+      "collection": "ASSET__char_head_classic_v001",
+      "file": "Assets/Staging/Starter_v001/Characters/Heads/char_head_classic_v001.blend"
+    },
+    {
+      "id": "char_torso_classic_v001",
+      "role": "torso",
+      "status": "draft",
+      "version": 1,
+      "collection": "ASSET__char_torso_classic_v001",
+      "file": "Assets/Staging/Starter_v001/Characters/Torsos/char_torso_classic_v001.blend"
+    },
+    {
+      "id": "char_arm_l_v001",
+      "role": "arm.L",
+      "status": "draft",
+      "version": 1,
+      "collection": "ASSET__char_arm_l_v001",
+      "file": "Assets/Staging/Starter_v001/Characters/Arms/char_arm_l_v001.blend"
+    },
+    {
+      "id": "char_arm_r_v001",
+      "role": "arm.R",
+      "status": "draft",
+      "version": 1,
+      "collection": "ASSET__char_arm_r_v001",
+      "file": "Assets/Staging/Starter_v001/Characters/Arms/char_arm_r_v001.blend"
+    },
+    {
+      "id": "char_arm_l_v002",
+      "role": "arm.L",
+      "status": "draft",
+      "version": 2,
+      "collection": "ASSET__char_arm_l_v002",
+      "file": "Assets/Staging/ArmFix_v002/Characters/Arms/char_arm_l_v002.blend",
+      "supersedes_candidate": "char_arm_l_v001",
+      "wrist_profile_revision": 2,
+      "note": "Revised shoulder profile; recessed socket, flat cuff, unchanged pivots."
+    },
+    {
+      "id": "char_arm_r_v002",
+      "role": "arm.R",
+      "status": "draft",
+      "version": 2,
+      "collection": "ASSET__char_arm_r_v002",
+      "file": "Assets/Staging/ArmFix_v002/Characters/Arms/char_arm_r_v002.blend",
+      "supersedes_candidate": "char_arm_r_v001",
+      "wrist_profile_revision": 2,
+      "note": "Revised shoulder profile; recessed socket, flat cuff, unchanged pivots."
+    },
+    {
+      "id": "char_arm_l_v003",
+      "role": "arm.L",
+      "status": "draft",
+      "version": 3,
+      "collection": "ASSET__char_arm_l_v003",
+      "file": "Assets/Staging/ArmProfile_v003/Characters/Arms/char_arm_l_v003.blend",
+      "supersedes_candidate": "char_arm_l_v002",
+      "wrist_profile_revision": 2,
+      "arm_profile_revision": 3,
+      "note": "Classic visibly bent V elbow; rear/outward elbow, forward lower segment. Recessed socket, flat cuff, unchanged pivots."
+    },
+    {
+      "id": "char_arm_r_v003",
+      "role": "arm.R",
+      "status": "draft",
+      "version": 3,
+      "collection": "ASSET__char_arm_r_v003",
+      "file": "Assets/Staging/ArmProfile_v003/Characters/Arms/char_arm_r_v003.blend",
+      "supersedes_candidate": "char_arm_r_v002",
+      "wrist_profile_revision": 2,
+      "arm_profile_revision": 3,
+      "note": "Classic visibly bent V elbow; rear/outward elbow, forward lower segment. Recessed socket, flat cuff, unchanged pivots."
+    },
+    {
+      "id": "char_hand_c_grip_v001",
+      "role": "hand",
+      "status": "draft",
+      "version": 1,
+      "collection": "ASSET__char_hand_c_grip_v001",
+      "file": "Assets/Staging/Starter_v001/Characters/Hands/char_hand_c_grip_v001.blend"
+    },
+    {
+      "id": "char_hips_classic_v001",
+      "role": "hips",
+      "status": "draft",
+      "version": 1,
+      "collection": "ASSET__char_hips_classic_v001",
+      "file": "Assets/Staging/Starter_v001/Characters/Hips/char_hips_classic_v001.blend"
+    },
+    {
+      "id": "char_leg_adult_v001",
+      "role": "leg.adult",
+      "status": "draft",
+      "version": 1,
+      "collection": "ASSET__char_leg_adult_v001",
+      "file": "Assets/Staging/Starter_v001/Characters/Legs/Adult/char_leg_adult_v001.blend"
+    },
+    {
+      "id": "char_leg_child_v001",
+      "role": "leg.child",
+      "status": "draft",
+      "version": 1,
+      "collection": "ASSET__char_leg_child_v001",
+      "file": "Assets/Staging/Starter_v001/Characters/Legs/Child/char_leg_child_v001.blend"
+    },
+    {
+      "id": "brick_brick_1x1_v001",
+      "role": "brick.1x1",
+      "status": "draft",
+      "version": 1,
+      "collection": "ASSET__brick_brick_1x1_v001",
+      "file": "Assets/Staging/Starter_v001/Bricks/Bricks/brick_brick_1x1_v001.blend",
+      "stud_grid": [
+        1,
+        1
+      ],
+      "nominal_body_height_mm": 9.6
+    },
+    {
+      "id": "brick_brick_1x2_v001",
+      "role": "brick.1x2",
+      "status": "draft",
+      "version": 1,
+      "collection": "ASSET__brick_brick_1x2_v001",
+      "file": "Assets/Staging/Starter_v001/Bricks/Bricks/brick_brick_1x2_v001.blend",
+      "stud_grid": [
+        1,
+        2
+      ],
+      "nominal_body_height_mm": 9.6
+    },
+    {
+      "id": "brick_brick_2x2_v001",
+      "role": "brick.2x2",
+      "status": "draft",
+      "version": 1,
+      "collection": "ASSET__brick_brick_2x2_v001",
+      "file": "Assets/Staging/Starter_v001/Bricks/Bricks/brick_brick_2x2_v001.blend",
+      "stud_grid": [
+        2,
+        2
+      ],
+      "nominal_body_height_mm": 9.6
+    },
+    {
+      "id": "brick_brick_2x4_v001",
+      "role": "brick.2x4",
+      "status": "draft",
+      "version": 1,
+      "collection": "ASSET__brick_brick_2x4_v001",
+      "file": "Assets/Staging/Starter_v001/Bricks/Bricks/brick_brick_2x4_v001.blend",
+      "stud_grid": [
+        2,
+        4
+      ],
+      "nominal_body_height_mm": 9.6
+    },
+    {
+      "id": "brick_plate_2x4_v001",
+      "role": "plate.2x4",
+      "status": "draft",
+      "version": 1,
+      "collection": "ASSET__brick_plate_2x4_v001",
+      "file": "Assets/Staging/Starter_v001/Bricks/Plates/brick_plate_2x4_v001.blend",
+      "stud_grid": [
+        2,
+        4
+      ],
+      "nominal_body_height_mm": 3.2
+    },
+    {
+      "id": "brick_tile_1x2_v001",
+      "role": "tile.1x2",
+      "status": "draft",
+      "version": 1,
+      "collection": "ASSET__brick_tile_1x2_v001",
+      "file": "Assets/Staging/Starter_v001/Bricks/Tiles/brick_tile_1x2_v001.blend",
+      "stud_grid": [
+        1,
+        2
+      ],
+      "nominal_body_height_mm": 3.2
+    },
+    {
+      "id": "char_assembly_adult_v001",
+      "role": "character.adult",
+      "status": "draft",
+      "version": 1,
+      "collection": "FIGURE__ADULT",
+      "file": "Assets/Staging/Starter_v001/Character_Candidates.blend",
+      "dependencies": [
+        "char_head_classic_v001",
+        "char_torso_classic_v001",
+        "char_arm_l_v001",
+        "char_arm_r_v001",
+        "char_hand_c_grip_v001",
+        "char_hips_classic_v001",
+        "char_leg_adult_v001"
+      ],
+      "note": "Assemblaggio candidato in scena comparativa; mesh superiori condivise. Riposizionare ROOT a 0 per il template standalone."
+    },
+    {
+      "id": "char_assembly_child_v001",
+      "role": "character.child",
+      "status": "draft",
+      "version": 1,
+      "collection": "FIGURE__CHILD",
+      "file": "Assets/Staging/Starter_v001/Character_Candidates.blend",
+      "dependencies": [
+        "char_head_classic_v001",
+        "char_torso_classic_v001",
+        "char_arm_l_v001",
+        "char_arm_r_v001",
+        "char_hand_c_grip_v001",
+        "char_hips_classic_v001",
+        "char_leg_child_v001"
+      ],
+      "note": "Assemblaggio candidato in scena comparativa; mesh superiori condivise. Riposizionare ROOT a 0 per il template standalone."
+    },
+    {
+      "id": "char_assembly_adult_v002",
+      "role": "character.adult",
+      "status": "draft",
+      "version": 1,
+      "collection": "LEGO_Character",
+      "file": "Work/Generated/ClassicMinifig_v001/Character_Classic_v001.blend",
+      "dependencies": [
+        "char_head_classic_v001",
+        "char_torso_classic_v001",
+        "char_arm_l_v003",
+        "char_arm_r_v003",
+        "char_hand_c_grip_v001",
+        "char_hips_classic_v001",
+        "char_leg_adult_v001"
+      ],
+      "note": "Assemblaggio standalone: 9 mesh indipendenti (Head, Torso, Arm_L/R, Hand_L/R, Hips, Leg_L/R) con gerarchia pivot del contratto (MPI identity, offset locali mm), braccia profilo v003, piedi Z=0, altezza 40mm. QA numerico in Work/QA/ClassicMinifig_v001/qa_numeric.json; render in view_*.png. In attesa di approvazione umana."
+    },
+    {
+      "id": "char_arm_l_v004",
+      "role": "arm.L",
+      "status": "draft",
+      "version": 4,
+      "collection": "ASSET__char_arm_l_v004",
+      "file": "Assets/Staging/ArmResearch_v004/Characters/Arms/char_arm_l_v004.blend",
+      "supersedes_candidate": "char_arm_l_v003",
+      "wrist_profile_revision": 4,
+      "arm_profile_revision": 4,
+      "note": "Research-based moderate 45-degree bend, compact shoulder, coaxial tilted blind wrist socket; unchanged pivot positions."
+    },
+    {
+      "id": "char_arm_r_v004",
+      "role": "arm.R",
+      "status": "draft",
+      "version": 4,
+      "collection": "ASSET__char_arm_r_v004",
+      "file": "Assets/Staging/ArmResearch_v004/Characters/Arms/char_arm_r_v004.blend",
+      "supersedes_candidate": "char_arm_r_v003",
+      "wrist_profile_revision": 4,
+      "arm_profile_revision": 4,
+      "note": "Research-based moderate 45-degree bend, compact shoulder, coaxial tilted blind wrist socket; unchanged pivot positions."
+    },
+    {
+      "id": "char_hand_c_grip_v002",
+      "role": "hand",
+      "status": "draft",
+      "version": 2,
+      "collection": "ASSET__char_hand_c_grip_v002",
+      "file": "Assets/Staging/HandResearch_v005/Characters/Hands/char_hand_c_grip_v002.blend",
+      "supersedes_candidate": "char_hand_c_grip_v001",
+      "hand_profile_revision": 2,
+      "note": "Only grip axial depth widened to 4.0 mm; v004 arm, C opening, stem, pivot and neutral pose unchanged."
+    },
+    {
+      "id": "char_assembly_adult_v003",
+      "role": "character.adult",
+      "status": "approved",
+      "version": 3,
+      "collection": "LEGO_Character",
+      "file": "Assets/Characters/Adult/Classic_v003/Character_Classic_v003.blend",
+      "dependencies": [
+        "char_head_classic_v001",
+        "char_torso_classic_v001",
+        "char_arm_l_v004",
+        "char_arm_r_v004",
+        "char_hand_c_grip_v002",
+        "char_hips_classic_v001",
+        "char_leg_adult_v001"
+      ],
+      "note": "Assemblaggio standalone da riferimento immagine: 9 componenti (Head, Torso, Arm_L/R, Hand_L/R, Hips, Leg_L/R) in collection LEGO_Character, braccia v004 e mani v002, materiali LEGO_Yellow/Red/Blue/Black (metallic 0, roughness 0.25), piedi Z=0, altezza 40mm. QA numerico e visivo in Work/QA/ClassicMinifig_v002/ (audit senza warning). In attesa di approvazione umana."
+    },
+    {
+      "id": "anim_minifig_walk_v002",
+      "role": "animation",
+      "status": "approved",
+      "version": 2,
+      "collection": "RIG__Minifig_Walk",
+      "file": "Assets/Rigs/Animations/Minifig_Separate_v002/Character_Walk.blend",
+      "dependencies": [
+        "char_assembly_adult_v003"
+      ],
+      "actions": [
+        "Minifig_Walk"
+      ],
+      "fps": 24,
+      "timeline": [
+        1,
+        24
+      ],
+      "loop": true,
+      "root_motion_policy": "in-place (il motore trasla il nodo; lo scene non contiene root motion)",
+      "supersedes": "anim_minifig_walkrun_v001",
+      "note": "Animazione CAMMINATA standalone su copia isolata del master approvato (mesh condivise, parti rigide, nessuna deformazione). Ciclo 24 frame (loop), swing gambe 22°, braccia 18°, no lean. Bob radice k*sin^2 per contatto piedi (worst Z = -0.325 mm). Pivot articolari del contratto (anca/spalla/ROOT), mani e testa in posa neutra. Timeline indipendente 1-24. QA in Work/QA/Minifig_Separate_v002/. Approvata dall'utente il 2026-12-30."
+    },
+    {
+      "id": "anim_minifig_run_v002",
+      "role": "animation",
+      "status": "approved",
+      "version": 2,
+      "collection": "RIG__Minifig_Run",
+      "file": "Assets/Rigs/Animations/Minifig_Separate_v002/Character_Run.blend",
+      "dependencies": [
+        "char_assembly_adult_v003"
+      ],
+      "actions": [
+        "Minifig_Run"
+      ],
+      "fps": 24,
+      "timeline": [
+        1,
+        16
+      ],
+      "loop": true,
+      "root_motion_policy": "in-place (il motore trasla il nodo; lo scene non contiene root motion)",
+      "supersedes": "anim_minifig_walkrun_v001",
+      "note": "Animazione CORSA standalone su copia isolata del master approvato (mesh condivise, parti rigide, nessuna deformazione). Ciclo 16 frame (loop), swing gambe 30°, braccia 35°, lean torso 8°. Bob radice k*sin^2 per contatto piedi (worst Z = -0.319 mm). Pivot articolari del contratto (anca/spalla/ROOT), mani e testa in posa neutra. Timeline indipendente 1-16. QA in Work/QA/Minifig_Separate_v002/. Approvata dall'utente il 2026-12-30."
+    },
+    {
+      "id": "rig_brickstudio_adult_v001",
+      "role": "rig",
+      "status": "approved",
+      "version": 1,
+      "collection": "RIG__BrickStudio_Adult_v001",
+      "file": "Assets/Rigs/Universal_v001/Adult.blend",
+      "dependencies": [
+        "char_assembly_adult_v003"
+      ],
+      "note": "Approvato dall'utente il 2026-12-30. Migrazione numerica e QA visiva superati; movimento originale preservato."
+    },
+    {
+      "id": "anim_brickstudio_adult_walk_v001",
+      "role": "animation.action",
+      "status": "approved",
+      "version": 1,
+      "file": "Assets/Animations/Adult/Walk_v001.blend",
+      "actions": [
+        "BrickStudio_Adult_Walk_v001"
+      ],
+      "fps": 24,
+      "timeline": [
+        1,
+        24
+      ],
+      "loop": true,
+      "root_motion_policy": "in-place",
+      "dependencies": [
+        "rig_brickstudio_adult_v001",
+        "anim_minifig_walk_v002"
+      ],
+      "note": "Approvato dall'utente il 2026-12-30. Migrazione numerica e QA visiva superati; movimento originale preservato."
+    },
+    {
+      "id": "anim_brickstudio_adult_run_v001",
+      "role": "animation.action",
+      "status": "approved",
+      "version": 1,
+      "file": "Assets/Animations/Adult/Run_v001.blend",
+      "actions": [
+        "BrickStudio_Adult_Run_v001"
+      ],
+      "fps": 24,
+      "timeline": [
+        1,
+        16
+      ],
+      "loop": true,
+      "root_motion_policy": "in-place",
+      "dependencies": [
+        "rig_brickstudio_adult_v001",
+        "anim_minifig_run_v002"
+      ],
+      "note": "Approvato dall'utente il 2026-12-30. Migrazione numerica e QA visiva superati; movimento originale preservato."
+    }
+  ]
+}

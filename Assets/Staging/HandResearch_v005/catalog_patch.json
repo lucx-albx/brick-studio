@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "standard": "BrickStudio-v1",
+  "assets": [
+    {
+      "id": "char_hand_c_grip_v002",
+      "role": "hand",
+      "status": "draft",
+      "version": 2,
+      "collection": "ASSET__char_hand_c_grip_v002",
+      "file": "Assets/Staging/HandResearch_v005/Characters/Hands/char_hand_c_grip_v002.blend",
+      "supersedes_candidate": "char_hand_c_grip_v001",
+      "hand_profile_revision": 2,
+      "note": "Only grip axial depth widened to 4.0 mm; v004 arm, C opening, stem, pivot and neutral pose unchanged."
+    }
+  ],
+  "merge_policy": "Add only char_hand_c_grip_v002; preserve all catalog records. v001 grip depth obsolete for new figures; all v004 arms and other assets unchanged. Draft pending human approval."
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "standard": "BrickStudio-v1",
+  "assets": [
+    {
+      "id": "char_arm_l_v004",
+      "role": "arm.L",
+      "status": "draft",
+      "version": 4,
+      "collection": "ASSET__char_arm_l_v004",
+      "file": "Assets/Staging/ArmResearch_v004/Characters/Arms/char_arm_l_v004.blend",
+      "supersedes_candidate": "char_arm_l_v003",
+      "wrist_profile_revision": 4,
+      "arm_profile_revision": 4,
+      "note": "Research-based moderate 45-degree bend, compact shoulder, coaxial tilted blind wrist socket; unchanged pivot positions."
+    },
+    {
+      "id": "char_arm_r_v004",
+      "role": "arm.R",
+      "status": "draft",
+      "version": 4,
+      "collection": "ASSET__char_arm_r_v004",
+      "file": "Assets/Staging/ArmResearch_v004/Characters/Arms/char_arm_r_v004.blend",
+      "supersedes_candidate": "char_arm_r_v003",
+      "wrist_profile_revision": 4,
+      "arm_profile_revision": 4,
+      "note": "Research-based moderate 45-degree bend, compact shoulder, coaxial tilted blind wrist socket; unchanged pivot positions."
+    }
+  ],
+  "merge_policy": "Add v004 IDs only. Preserve existing records; prior v001–v003 arm shapes superseded for classic new builds. Draft pending human approval."
+}

@@ -1,0 +1,1204 @@
+{
+  "revision": 4,
+  "blender_version": "4.3.2",
+  "status": "draft",
+  "tests": {
+    "adult": {
+      "standard": "BrickStudio-v1",
+      "figures": [
+        {
+          "name": "adult/ROOT",
+          "age": "adult",
+          "bounds_mm": [
+            [
+              -12.3773,
+              -5.516,
+              0.0
+            ],
+            [
+              12.3773,
+              5.5,
+              40.0
+            ]
+          ],
+          "height_mm": 40.0,
+          "expected_height_mm": 40.0,
+          "height_pass": true,
+          "floor_pass": true
+        }
+      ],
+      "objects": [
+        {
+          "name": "adult/hips__belt",
+          "asset_id": "char_hips_classic_v001",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "adult/hips__center_connector",
+          "asset_id": "char_hips_classic_v001",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "adult/torso__shell",
+          "asset_id": "char_torso_classic_v001",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "adult/head__body",
+          "asset_id": "char_head_classic_v001",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "adult/head__neck_collar",
+          "asset_id": "char_head_classic_v001",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "adult/head__print_eye_L",
+          "asset_id": "char_head_classic_v001",
+          "nonmanifold_edges": 40,
+          "zero_area_faces": 0,
+          "open_surface_expected": true,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "adult/head__print_eye_R",
+          "asset_id": "char_head_classic_v001",
+          "nonmanifold_edges": 40,
+          "zero_area_faces": 0,
+          "open_surface_expected": true,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "adult/head__print_smile",
+          "asset_id": "char_head_classic_v001",
+          "nonmanifold_edges": 66,
+          "zero_area_faces": 0,
+          "open_surface_expected": true,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "adult/head__stud",
+          "asset_id": "char_head_classic_v001",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "adult/arm.L__curved_sleeve",
+          "asset_id": "char_arm_l_v004",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "adult/hand.L__clamp",
+          "asset_id": "char_hand_c_grip_v001",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "adult/hand.L__wrist_stem",
+          "asset_id": "char_hand_c_grip_v001",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "adult/leg.L__hip_shin_foot",
+          "asset_id": "char_leg_adult_v001",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "adult/arm.R__curved_sleeve",
+          "asset_id": "char_arm_r_v004",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "adult/hand.R__clamp",
+          "asset_id": "char_hand_c_grip_v001",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "adult/hand.R__wrist_stem",
+          "asset_id": "char_hand_c_grip_v001",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "adult/leg.R__hip_shin_foot",
+          "asset_id": "char_leg_adult_v001",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        }
+      ],
+      "warnings": [],
+      "socket_checks": [
+        {
+          "figure": "adult",
+          "role": "hips",
+          "local_mm": [
+            0.0,
+            0.0,
+            14.5
+          ],
+          "expected_mm": [
+            0,
+            0,
+            14.5
+          ],
+          "pass": true
+        },
+        {
+          "figure": "adult",
+          "role": "torso",
+          "local_mm": [
+            0.0,
+            0.0,
+            1.9
+          ],
+          "expected_mm": [
+            0,
+            0,
+            1.9
+          ],
+          "pass": true
+        },
+        {
+          "figure": "adult",
+          "role": "head",
+          "local_mm": [
+            0.0,
+            0.0,
+            13.2
+          ],
+          "expected_mm": [
+            0,
+            0,
+            13.2
+          ],
+          "pass": true
+        },
+        {
+          "figure": "adult",
+          "role": "arm.L",
+          "local_mm": [
+            5.35,
+            0.0,
+            10.35
+          ],
+          "expected_mm": [
+            5.35,
+            0,
+            10.35
+          ],
+          "pass": true
+        },
+        {
+          "figure": "adult",
+          "role": "hand.L",
+          "local_mm": [
+            4.0,
+            -0.65,
+            -9.6
+          ],
+          "expected_mm": [
+            4.0,
+            -0.65,
+            -9.6
+          ],
+          "pass": true
+        },
+        {
+          "figure": "adult",
+          "role": "leg.L",
+          "local_mm": [
+            3.55,
+            0.0,
+            -2.5
+          ],
+          "expected_mm": [
+            3.55,
+            0,
+            -2.5
+          ],
+          "pass": true
+        },
+        {
+          "figure": "adult",
+          "role": "arm.R",
+          "local_mm": [
+            -5.35,
+            0.0,
+            10.35
+          ],
+          "expected_mm": [
+            -5.35,
+            0,
+            10.35
+          ],
+          "pass": true
+        },
+        {
+          "figure": "adult",
+          "role": "hand.R",
+          "local_mm": [
+            -4.0,
+            -0.65,
+            -9.6
+          ],
+          "expected_mm": [
+            -4.0,
+            -0.65,
+            -9.6
+          ],
+          "pass": true
+        },
+        {
+          "figure": "adult",
+          "role": "leg.R",
+          "local_mm": [
+            -3.55,
+            0.0,
+            -2.5
+          ],
+          "expected_mm": [
+            -3.55,
+            0,
+            -2.5
+          ],
+          "pass": true
+        }
+      ],
+      "figure_count": {
+        "requested": 1,
+        "actual": 1,
+        "requested_age": "adult",
+        "actual_ages": [
+          "adult"
+        ],
+        "pass": true
+      },
+      "arm_profile_checks": [
+        {
+          "figure": "adult",
+          "side": "L",
+          "upper_rear_deg": 25.83,
+          "lower_forward_deg": 20.02,
+          "side_bend_deg": 45.85,
+          "elbow_xyz_mm": [
+            2.6104,
+            1.3609,
+            -3.5299
+          ],
+          "wrist_axis_error_deg": 0.0,
+          "pass": true
+        },
+        {
+          "figure": "adult",
+          "side": "R",
+          "upper_rear_deg": 25.83,
+          "lower_forward_deg": 20.02,
+          "side_bend_deg": 45.85,
+          "elbow_xyz_mm": [
+            -2.6104,
+            1.3609,
+            -3.5299
+          ],
+          "wrist_axis_error_deg": 0.0,
+          "pass": true
+        }
+      ],
+      "wrist_checks": [
+        {
+          "figure": "adult",
+          "side": "L",
+          "cuff_z_mm": 0.8,
+          "clamp_top_mm": 0.6,
+          "clearance_mm": 0.2,
+          "sleeve_clamp_triangle_overlaps": 0,
+          "sleeve_stem_triangle_overlaps": 0,
+          "bore_depth_probes_mm": [
+            1.85,
+            1.85,
+            1.85,
+            1.85,
+            1.85
+          ],
+          "pass": true
+        },
+        {
+          "figure": "adult",
+          "side": "R",
+          "cuff_z_mm": 0.8,
+          "clamp_top_mm": 0.6,
+          "clearance_mm": 0.2,
+          "sleeve_clamp_triangle_overlaps": 0,
+          "sleeve_stem_triangle_overlaps": 0,
+          "bore_depth_probes_mm": [
+            1.85,
+            1.85,
+            1.85,
+            1.85,
+            1.85
+          ],
+          "pass": true
+        }
+      ],
+      "note": "Partial check only. Visual fidelity, evaluated modifier topology outside the wrist, other collisions, curvature beyond measured sections and full articulation must be verified separately. Count requires scene metadata; role/socket checks target starter naming. Wrist measurements expect a neutral pose."
+    },
+    "child": {
+      "standard": "BrickStudio-v1",
+      "figures": [
+        {
+          "name": "child/ROOT",
+          "age": "child",
+          "bounds_mm": [
+            [
+              -12.3773,
+              -5.516,
+              0.0
+            ],
+            [
+              12.3773,
+              5.5,
+              35.6
+            ]
+          ],
+          "height_mm": 35.6,
+          "expected_height_mm": 35.6,
+          "height_pass": true,
+          "floor_pass": true
+        }
+      ],
+      "objects": [
+        {
+          "name": "child/hips__belt",
+          "asset_id": "char_hips_classic_v001",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "child/hips__center_connector",
+          "asset_id": "char_hips_classic_v001",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "child/torso__shell",
+          "asset_id": "char_torso_classic_v001",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "child/head__body",
+          "asset_id": "char_head_classic_v001",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "child/head__neck_collar",
+          "asset_id": "char_head_classic_v001",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "child/head__print_eye_L",
+          "asset_id": "char_head_classic_v001",
+          "nonmanifold_edges": 40,
+          "zero_area_faces": 0,
+          "open_surface_expected": true,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "child/head__print_eye_R",
+          "asset_id": "char_head_classic_v001",
+          "nonmanifold_edges": 40,
+          "zero_area_faces": 0,
+          "open_surface_expected": true,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "child/head__print_smile",
+          "asset_id": "char_head_classic_v001",
+          "nonmanifold_edges": 66,
+          "zero_area_faces": 0,
+          "open_surface_expected": true,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "child/head__stud",
+          "asset_id": "char_head_classic_v001",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "child/arm.L__curved_sleeve",
+          "asset_id": "char_arm_l_v004",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "child/hand.L__clamp",
+          "asset_id": "char_hand_c_grip_v001",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "child/hand.L__wrist_stem",
+          "asset_id": "char_hand_c_grip_v001",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "child/leg.L__hip_shin_foot",
+          "asset_id": "char_leg_child_v001",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "child/arm.R__curved_sleeve",
+          "asset_id": "char_arm_r_v004",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "child/hand.R__clamp",
+          "asset_id": "char_hand_c_grip_v001",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "child/hand.R__wrist_stem",
+          "asset_id": "char_hand_c_grip_v001",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "child/leg.R__hip_shin_foot",
+          "asset_id": "char_leg_child_v001",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        }
+      ],
+      "warnings": [],
+      "socket_checks": [
+        {
+          "figure": "child",
+          "role": "hips",
+          "local_mm": [
+            0.0,
+            0.0,
+            10.1
+          ],
+          "expected_mm": [
+            0,
+            0,
+            10.1
+          ],
+          "pass": true
+        },
+        {
+          "figure": "child",
+          "role": "torso",
+          "local_mm": [
+            0.0,
+            0.0,
+            1.9
+          ],
+          "expected_mm": [
+            0,
+            0,
+            1.9
+          ],
+          "pass": true
+        },
+        {
+          "figure": "child",
+          "role": "head",
+          "local_mm": [
+            0.0,
+            0.0,
+            13.2
+          ],
+          "expected_mm": [
+            0,
+            0,
+            13.2
+          ],
+          "pass": true
+        },
+        {
+          "figure": "child",
+          "role": "arm.L",
+          "local_mm": [
+            5.35,
+            0.0,
+            10.35
+          ],
+          "expected_mm": [
+            5.35,
+            0,
+            10.35
+          ],
+          "pass": true
+        },
+        {
+          "figure": "child",
+          "role": "hand.L",
+          "local_mm": [
+            4.0,
+            -0.65,
+            -9.6
+          ],
+          "expected_mm": [
+            4.0,
+            -0.65,
+            -9.6
+          ],
+          "pass": true
+        },
+        {
+          "figure": "child",
+          "role": "leg.L",
+          "local_mm": [
+            3.55,
+            0.0,
+            -2.5
+          ],
+          "expected_mm": [
+            3.55,
+            0,
+            -2.5
+          ],
+          "pass": true
+        },
+        {
+          "figure": "child",
+          "role": "arm.R",
+          "local_mm": [
+            -5.35,
+            0.0,
+            10.35
+          ],
+          "expected_mm": [
+            -5.35,
+            0,
+            10.35
+          ],
+          "pass": true
+        },
+        {
+          "figure": "child",
+          "role": "hand.R",
+          "local_mm": [
+            -4.0,
+            -0.65,
+            -9.6
+          ],
+          "expected_mm": [
+            -4.0,
+            -0.65,
+            -9.6
+          ],
+          "pass": true
+        },
+        {
+          "figure": "child",
+          "role": "leg.R",
+          "local_mm": [
+            -3.55,
+            0.0,
+            -2.5
+          ],
+          "expected_mm": [
+            -3.55,
+            0,
+            -2.5
+          ],
+          "pass": true
+        }
+      ],
+      "figure_count": {
+        "requested": 1,
+        "actual": 1,
+        "requested_age": "child",
+        "actual_ages": [
+          "child"
+        ],
+        "pass": true
+      },
+      "arm_profile_checks": [
+        {
+          "figure": "child",
+          "side": "L",
+          "upper_rear_deg": 25.83,
+          "lower_forward_deg": 20.02,
+          "side_bend_deg": 45.85,
+          "elbow_xyz_mm": [
+            2.6104,
+            1.3609,
+            -3.5299
+          ],
+          "wrist_axis_error_deg": 0.0,
+          "pass": true
+        },
+        {
+          "figure": "child",
+          "side": "R",
+          "upper_rear_deg": 25.83,
+          "lower_forward_deg": 20.02,
+          "side_bend_deg": 45.85,
+          "elbow_xyz_mm": [
+            -2.6104,
+            1.3609,
+            -3.5299
+          ],
+          "wrist_axis_error_deg": 0.0,
+          "pass": true
+        }
+      ],
+      "wrist_checks": [
+        {
+          "figure": "child",
+          "side": "L",
+          "cuff_z_mm": 0.8,
+          "clamp_top_mm": 0.6,
+          "clearance_mm": 0.2,
+          "sleeve_clamp_triangle_overlaps": 0,
+          "sleeve_stem_triangle_overlaps": 0,
+          "bore_depth_probes_mm": [
+            1.85,
+            1.85,
+            1.85,
+            1.85,
+            1.85
+          ],
+          "pass": true
+        },
+        {
+          "figure": "child",
+          "side": "R",
+          "cuff_z_mm": 0.8,
+          "clamp_top_mm": 0.6,
+          "clearance_mm": 0.2,
+          "sleeve_clamp_triangle_overlaps": 0,
+          "sleeve_stem_triangle_overlaps": 0,
+          "bore_depth_probes_mm": [
+            1.85,
+            1.85,
+            1.85,
+            1.85,
+            1.85
+          ],
+          "pass": true
+        }
+      ],
+      "note": "Partial check only. Visual fidelity, evaluated modifier topology outside the wrist, other collisions, curvature beyond measured sections and full articulation must be verified separately. Count requires scene metadata; role/socket checks target starter naming. Wrist measurements expect a neutral pose."
+    },
+    "replacement_from_v003": {
+      "standard": "BrickStudio-v1",
+      "figures": [
+        {
+          "name": "adult/ROOT",
+          "age": "adult",
+          "bounds_mm": [
+            [
+              -12.3773,
+              -5.516,
+              0.0
+            ],
+            [
+              12.3773,
+              5.5,
+              40.0
+            ]
+          ],
+          "height_mm": 40.0,
+          "expected_height_mm": 40.0,
+          "height_pass": true,
+          "floor_pass": true
+        }
+      ],
+      "objects": [
+        {
+          "name": "adult/hips__belt",
+          "asset_id": "char_hips_classic_v001",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "adult/hips__center_connector",
+          "asset_id": "char_hips_classic_v001",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "adult/torso__shell",
+          "asset_id": "char_torso_classic_v001",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "adult/head__body",
+          "asset_id": "char_head_classic_v001",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "adult/head__neck_collar",
+          "asset_id": "char_head_classic_v001",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "adult/head__print_eye_L",
+          "asset_id": "char_head_classic_v001",
+          "nonmanifold_edges": 40,
+          "zero_area_faces": 0,
+          "open_surface_expected": true,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "adult/head__print_eye_R",
+          "asset_id": "char_head_classic_v001",
+          "nonmanifold_edges": 40,
+          "zero_area_faces": 0,
+          "open_surface_expected": true,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "adult/head__print_smile",
+          "asset_id": "char_head_classic_v001",
+          "nonmanifold_edges": 66,
+          "zero_area_faces": 0,
+          "open_surface_expected": true,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "adult/head__stud",
+          "asset_id": "char_head_classic_v001",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "adult/arm.L__curved_sleeve",
+          "asset_id": "char_arm_l_v004",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "adult/hand.L__clamp",
+          "asset_id": "char_hand_c_grip_v001",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "adult/hand.L__wrist_stem",
+          "asset_id": "char_hand_c_grip_v001",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "adult/leg.L__hip_shin_foot",
+          "asset_id": "char_leg_adult_v001",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "adult/arm.R__curved_sleeve",
+          "asset_id": "char_arm_r_v004",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "adult/hand.R__clamp",
+          "asset_id": "char_hand_c_grip_v001",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "adult/hand.R__wrist_stem",
+          "asset_id": "char_hand_c_grip_v001",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        },
+        {
+          "name": "adult/leg.R__hip_shin_foot",
+          "asset_id": "char_leg_adult_v001",
+          "nonmanifold_edges": 0,
+          "zero_area_faces": 0,
+          "open_surface_expected": false,
+          "scale_ok": true,
+          "material_ok": true
+        }
+      ],
+      "warnings": [],
+      "socket_checks": [
+        {
+          "figure": "adult",
+          "role": "hips",
+          "local_mm": [
+            0.0,
+            0.0,
+            14.5
+          ],
+          "expected_mm": [
+            0,
+            0,
+            14.5
+          ],
+          "pass": true
+        },
+        {
+          "figure": "adult",
+          "role": "torso",
+          "local_mm": [
+            0.0,
+            0.0,
+            1.9
+          ],
+          "expected_mm": [
+            0,
+            0,
+            1.9
+          ],
+          "pass": true
+        },
+        {
+          "figure": "adult",
+          "role": "head",
+          "local_mm": [
+            0.0,
+            0.0,
+            13.2
+          ],
+          "expected_mm": [
+            0,
+            0,
+            13.2
+          ],
+          "pass": true
+        },
+        {
+          "figure": "adult",
+          "role": "arm.L",
+          "local_mm": [
+            5.35,
+            0.0,
+            10.35
+          ],
+          "expected_mm": [
+            5.35,
+            0,
+            10.35
+          ],
+          "pass": true
+        },
+        {
+          "figure": "adult",
+          "role": "hand.L",
+          "local_mm": [
+            4.0,
+            -0.65,
+            -9.6
+          ],
+          "expected_mm": [
+            4.0,
+            -0.65,
+            -9.6
+          ],
+          "pass": true
+        },
+        {
+          "figure": "adult",
+          "role": "leg.L",
+          "local_mm": [
+            3.55,
+            0.0,
+            -2.5
+          ],
+          "expected_mm": [
+            3.55,
+            0,
+            -2.5
+          ],
+          "pass": true
+        },
+        {
+          "figure": "adult",
+          "role": "arm.R",
+          "local_mm": [
+            -5.35,
+            0.0,
+            10.35
+          ],
+          "expected_mm": [
+            -5.35,
+            0,
+            10.35
+          ],
+          "pass": true
+        },
+        {
+          "figure": "adult",
+          "role": "hand.R",
+          "local_mm": [
+            -4.0,
+            -0.65,
+            -9.6
+          ],
+          "expected_mm": [
+            -4.0,
+            -0.65,
+            -9.6
+          ],
+          "pass": true
+        },
+        {
+          "figure": "adult",
+          "role": "leg.R",
+          "local_mm": [
+            -3.55,
+            0.0,
+            -2.5
+          ],
+          "expected_mm": [
+            -3.55,
+            0,
+            -2.5
+          ],
+          "pass": true
+        }
+      ],
+      "figure_count": {
+        "requested": 1,
+        "actual": 1,
+        "requested_age": "adult",
+        "actual_ages": [
+          "adult"
+        ],
+        "pass": true
+      },
+      "arm_profile_checks": [
+        {
+          "figure": "adult",
+          "side": "L",
+          "upper_rear_deg": 25.83,
+          "lower_forward_deg": 20.02,
+          "side_bend_deg": 45.85,
+          "elbow_xyz_mm": [
+            2.6104,
+            1.3609,
+            -3.5299
+          ],
+          "wrist_axis_error_deg": 0.0,
+          "pass": true
+        },
+        {
+          "figure": "adult",
+          "side": "R",
+          "upper_rear_deg": 25.83,
+          "lower_forward_deg": 20.02,
+          "side_bend_deg": 45.85,
+          "elbow_xyz_mm": [
+            -2.6104,
+            1.3609,
+            -3.5299
+          ],
+          "wrist_axis_error_deg": 0.0,
+          "pass": true
+        }
+      ],
+      "wrist_checks": [
+        {
+          "figure": "adult",
+          "side": "L",
+          "cuff_z_mm": 0.8,
+          "clamp_top_mm": 0.6,
+          "clearance_mm": 0.2,
+          "sleeve_clamp_triangle_overlaps": 0,
+          "sleeve_stem_triangle_overlaps": 0,
+          "bore_depth_probes_mm": [
+            1.85,
+            1.85,
+            1.85,
+            1.85,
+            1.85
+          ],
+          "pass": true
+        },
+        {
+          "figure": "adult",
+          "side": "R",
+          "cuff_z_mm": 0.8,
+          "clamp_top_mm": 0.6,
+          "clearance_mm": 0.2,
+          "sleeve_clamp_triangle_overlaps": 0,
+          "sleeve_stem_triangle_overlaps": 0,
+          "bore_depth_probes_mm": [
+            1.85,
+            1.85,
+            1.85,
+            1.85,
+            1.85
+          ],
+          "pass": true
+        }
+      ],
+      "note": "Partial check only. Visual fidelity, evaluated modifier topology outside the wrist, other collisions, curvature beyond measured sections and full articulation must be verified separately. Count requires scene metadata; role/socket checks target starter naming. Wrist measurements expect a neutral pose."
+    },
+    "negative_v003": [
+      {
+        "figure": "adult",
+        "side": "L",
+        "pass": false,
+        "reason": "No measurable v004 ordered sweep rings; inspect custom mesh manually."
+      },
+      {
+        "figure": "adult",
+        "side": "R",
+        "pass": false,
+        "reason": "No measurable v004 ordered sweep rings; inspect custom mesh manually."
+      }
+    ]
+  },
+  "note": "Adult and child generated independently in isolated test outputs. The packaged preview contains one adult. Neutral pose only; full articulation and user PC not tested. No master approval."
+}

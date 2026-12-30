@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "standard": "BrickStudio-v1",
+  "notice": "Standard artistico interno calibrato sulla silhouette del riferimento e sulla ricerca documentata dei pezzi reali 3818/3819 (982/981). Quote in mm, non CAD industriale. Rev. 4: angolo di piega moderato ~45°, boccola coassiale all'avambraccio, stessa posizione dei pivot spalla/polso e stessa altezza dei personaggi; orientamento neutro polso aggiornato. Rev. 5: esclusivamente profondità della presa mano aumentata a 4.0 mm; invariati braccia v004, tutti gli altri componenti, pivot e posa.",
+  "units": {
+    "mm_to_blender_units": 0.001,
+    "front": "-Y",
+    "up": "+Z",
+    "character_left": "+X",
+    "floor_z": 0
+  },
+  "tolerances_mm": {
+    "socket_position": 0.1,
+    "bounds": 0.15,
+    "symmetry": 0.1,
+    "visible_joint_gap_target": 0.15,
+    "min_bevel": 0.08
+  },
+  "figure": {
+    "head": {
+      "diameter": 11.0,
+      "body_height": 8.9,
+      "stud_diameter": 5.2,
+      "stud_height": 1.5,
+      "collar_height": 1.1,
+      "collar_diameter": 6.6
+    },
+    "torso": {
+      "bottom_width": 14.0,
+      "top_width": 10.6,
+      "bottom_depth": 7.4,
+      "top_depth": 6.7,
+      "height": 12.1,
+      "shoulder_x": 5.35,
+      "shoulder_z": 10.35
+    },
+    "arm": {
+      "wrist_from_shoulder_left": [
+        4.0,
+        -0.65,
+        -9.6
+      ],
+      "max_radius": 2.2,
+      "shape_revision": 4,
+      "wrist_socket": {
+        "axis": "Along hand local +Z, same as forearm positive inward axis (mirrored X for right). Cuff plane normal = wrist stem axis, not world +Z.",
+        "cuff_above_wrist_mm": 0.8,
+        "inner_radius_mm": 1.2,
+        "outer_radius_mm": 1.55,
+        "socket_top_above_wrist_mm": 1.85,
+        "neutral_clamp_clearance_mm": 0.2,
+        "minimum_neutral_clamp_clearance_mm": 0.1,
+        "stem_radius_mm": 1.1,
+        "stem_top_mm": 1.62
+      },
+      "elbow_profile": {
+        "description": "Profilo anatomico rigido con spalla compatta, segmento superiore inclinato moderatamente indietro, singolo gomito arrotondato, segmento inferiore inclinato in avanti di circa 20°. Cambi di direzione laterali complessivi circa 45°, non 75-90°. Queste sono quote artistiche derivate dalla ricerca, non misure certificate.",
+        "source_ids": [
+          "LDraw 3818.dat / BrickLink 982",
+          "LDraw 3819.dat / BrickLink 981"
+        ],
+        "reference_raw_cuff_yz_ldu": [
+          18.9,
+          -9.9
+        ],
+        "reference_raw_elbow_yz_ldu": [
+          9.0,
+          0.0
+        ],
+        "reference_lower_arm_tilt_deg": 45.0,
+        "reference_neutral_backward_pose_deg": 25.0,
+        "shoulder_center_left_mm": [
+          0.52,
+          0.0,
+          -0.12
+        ],
+        "stem_axis_left": [
+          -0.195,
+          0.336,
+          0.922
+        ],
+        "lower_centerline_length_mm": 5.9,
+        "shoulder_cap_length_mm": 1.55,
+        "elbow_fillet_length_mm": 1.35,
+        "shoulder_cross_section_radii_mm": [
+          1.82,
+          2.18
+        ],
+        "elbow_cross_section_radii_mm": [
+          1.85,
+          2.08
+        ],
+        "forearm_cross_section_radii_mm": [
+          1.62,
+          1.86
+        ],
+        "target_side_bend_deg": 45.0,
+        "allowed_side_bend_deg": [
+          34.0,
+          54.0
+        ],
+        "upper_rear_tilt_deg": [
+          15.0,
+          33.0
+        ],
+        "lower_forward_tilt_deg": [
+          13.0,
+          30.0
+        ],
+        "max_elbow_y_mm": [
+          0.85,
+          1.75
+        ],
+        "min_elbow_abs_x_mm": 2.35,
+        "note": "Il polso rimane sul pivot precedente, ma ruota nella posa neutra per allinearsi alla boccola inclinata. No compensazioni forzate orizzontali; il bordo è piatto nel sistema di riferimento del polso."
+      }
+    },
+    "hand": {
+      "outer_diameter": 4.8,
+      "inner_diameter": 2.8,
+      "thickness": 4.0,
+      "opening_deg": 100.0,
+      "clamp_center_z": -1.8,
+      "wrist_stem_diameter": 2.2,
+      "shape_revision": 2,
+      "thickness_tolerance_mm": 0.1,
+      "depth_center_y_mm": -0.2
+    },
+    "hips": {
+      "width": 14.0,
+      "depth": 7.3,
+      "height": 1.9,
+      "axle_to_belt_bottom": 2.5,
+      "leg_x": 3.55
+    },
+    "legs": {
+      "width_each": 6.6,
+      "top_above_axle": 2.5,
+      "foot_depth": 7.3,
+      "foot_height": 3.1,
+      "adult_axle_height": 12.0,
+      "child_axle_height": 7.6
+    },
+    "adult_total_height": 40.0,
+    "child_total_height": 35.6
+  },
+  "brick_grid": {
+    "pitch": 8.0,
+    "planar_clearance": 0.2,
+    "brick_height": 9.6,
+    "plate_height": 3.2,
+    "stud_diameter": 4.8,
+    "stud_height": 1.8,
+    "wall_thickness": 1.2,
+    "top_thickness": 1.2
+  },
+  "materials": {
+    "ABS_Yellow": {
+      "srgb_hex": "#FBC400",
+      "roughness": 0.25
+    },
+    "ABS_Red": {
+      "srgb_hex": "#C91A09",
+      "roughness": 0.25
+    },
+    "ABS_Blue": {
+      "srgb_hex": "#0753AE",
+      "roughness": 0.25
+    },
+    "Print_Black": {
+      "srgb_hex": "#101010",
+      "roughness": 0.37
+    }
+  },
+  "revision": 5
+}
