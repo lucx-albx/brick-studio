@@ -207,50 +207,50 @@
       "sha256": "75b9eba7bc9c1707b029c2a4c67c2737d160d188c36769264a7a8b45ee65922a"
     },
     {
-      "id": "anim_brickstudio_adult_walk_v001",
+      "id": "anim_brickstudio_adult_walk_v002",
       "role": "animation.action",
       "status": "approved",
-      "version": 1,
-      "file": "Assets/Animations/Adult/Walk_v001.blend",
+      "version": 2,
+      "file": "Assets/Animations/Adult/Walk_v002.blend",
       "actions": [
-        "BrickStudio_Adult_Walk_v001"
+        "BrickStudio_Adult_Walk_v002"
       ],
       "fps": 24,
       "timeline": [
         1,
-        24
+        48
       ],
       "loop": true,
       "root_motion_policy": "in-place",
       "dependencies": [
         "rig_brickstudio_adult_v001"
       ],
-      "note": "Approvato dall'utente il 2026-12-30. Migrazione numerica e QA visiva superati; movimento originale preservato.",
+      "note": "Approvato dall'utente il 2026-12-30. Estensione al loop comune 48 frame (LCM di 24 e 16); movimento originale preservato, loop senza giunto verificato (diff 0.0). Supersede la v001.",
       "scope": "action",
-      "sha256": "2de69deff47bacb9a1c0da659392fe1c0205a34f5b8ba8e6cd9c1fff40157667"
+      "sha256": "5f2c0949ebba76645fd2df094a3f058d436516ca95294031a95dcb9b15bc181a"
     },
     {
-      "id": "anim_brickstudio_adult_run_v001",
+      "id": "anim_brickstudio_adult_run_v002",
       "role": "animation.action",
       "status": "approved",
-      "version": 1,
-      "file": "Assets/Animations/Adult/Run_v001.blend",
+      "version": 2,
+      "file": "Assets/Animations/Adult/Run_v002.blend",
       "actions": [
-        "BrickStudio_Adult_Run_v001"
+        "BrickStudio_Adult_Run_v002"
       ],
       "fps": 24,
       "timeline": [
         1,
-        16
+        48
       ],
       "loop": true,
       "root_motion_policy": "in-place",
       "dependencies": [
         "rig_brickstudio_adult_v001"
       ],
-      "note": "Approvato dall'utente il 2026-12-30. Migrazione numerica e QA visiva superati; movimento originale preservato.",
+      "note": "Approvato dall'utente il 2026-12-30. Estensione al loop comune 48 frame (LCM di 24 e 16); movimento originale preservato, loop senza giunto verificato (diff 0.0). Supersede la v001.",
       "scope": "action",
-      "sha256": "a160dd0a27b5c898eb2835cde15b061fb8ff808c92a9f17454eda31952f0e1d9"
+      "sha256": "4327f94b8c91062ad97bc50a8d7df5eae6e07ba65e2b8dca009076872c61f643"
     }
   ]
 }
