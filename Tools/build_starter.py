@@ -20,8 +20,8 @@ ARGS.add_argument("--age", choices=("adult","child","both"), default="adult", he
 ARGS.add_argument("--preview", action="store_true")
 opts = ARGS.parse_args(sys.argv[sys.argv.index("--")+1:] if "--" in sys.argv else [])
 OUT = (ROOT / opts.output).resolve()
-if not OUT.is_relative_to(ROOT / "Work" / "Generated") and not OUT.is_relative_to(ROOT / "Assets" / "Staging"):
-    raise ValueError("Output must be in Work/Generated or Assets/Staging")
+if not OUT.is_relative_to(ROOT / "Work" / "Generated"):
+    raise ValueError("Output must be in Work/Generated")
 if OUT.exists():
     raise FileExistsError(f"Refusing to overwrite: {OUT}")
 # This generator is intended for a dedicated fresh background process.

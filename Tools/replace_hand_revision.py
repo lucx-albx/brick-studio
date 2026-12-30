@@ -4,6 +4,7 @@ Run replace_hands(project_root, figure_root) via Blender MCP. No file writes.
 """
 from pathlib import Path
 import bpy
+import json
 
 def replace_hands(project_root, figure_root):
     root_path=Path(project_root).resolve()
@@ -38,7 +39,9 @@ def replace_hands(project_root, figure_root):
         targets.append((hand,clamp,stem))
     # Validate canonical geometry against the new library normalized along its local Y axis.
     asset="char_hand_c_grip_v002"
-    fp=root_path/"Assets/Staging/HandResearch_v005/Characters/Hands"/(asset+".blend")
+    entry=next(a for a in json.loads((root_path/"Assets/CATALOG.json").read_text(encoding="utf-8"))["assets"] if a["id"]==asset and a.get("scope")=="part")
+    fp=(root_path/entry["file"]).resolve()
+    if not fp.is_relative_to(root_path/"Assets/Parts"):raise ValueError("Invalid technical part path")
     if not fp.is_file(): raise FileNotFoundError(fp)
     with bpy.data.libraries.load(str(fp),link=False) as (src,dst):
         colname="ASSET__"+asset

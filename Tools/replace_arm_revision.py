@@ -49,7 +49,9 @@ def replace_arms(project_root, figure_root):
         if hand.animation_data or hand.constraints:
             raise ValueError("Animated/constrained wrist: manual revision needed")
         asset=f"char_arm_{side.lower()}_v004"
-        fp=root_path/"Assets/Staging/ArmResearch_v004/Characters/Arms"/(asset+".blend")
+        entry=next(a for a in json.loads((root_path/"Assets/CATALOG.json").read_text(encoding="utf-8"))["assets"] if a["id"]==asset and a.get("scope")=="part")
+        fp=(root_path/entry["file"]).resolve()
+        if not fp.is_relative_to(root_path/"Assets/Parts"):raise ValueError("Invalid technical part path")
         if not fp.is_file(): raise FileNotFoundError(fp)
         candidates.append((side,ar,target,hand,desired,asset,fp))
     replacements=[]

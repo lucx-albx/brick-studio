@@ -17,3 +17,5 @@ Checklist obbligatoria:
 5. Attacchi: test rotazioni su copia se si tratta di personaggio pronto per rig; verifica posa neutra al termine. Non toccare i master. Se manca una vista, non segnare pass.
 6. Esegui Tools/audit_scene.py (filtra collection del personaggio se presente), leggi report e interpreta warning; è verifica automatica parziale, NON sostituisce l'occhio. Registra screenshot, misure, revisioni e problemi in Work/QA/<task>.
 7. Correggi solo difetto rilevato, riesegui test; massimo 2 iterazioni mirate. Stato validated solo dopo QA visivo e numerico. approved richiede esplicita approvazione umana.
+
+8. Gate di consegna: un vero .blend salvato in Work/Generated/<task>, path verificato, byte non zero. Per finale, finalizer deve riaprire con una sola figura e mesh presenti; verifica Action richieste e risorse locali. Un render PNG non è una consegna di modello. Non aggiungere record personaggio in CATALOG; report e immagini sono opzionali accanto al file personale.

@@ -49,3 +49,6 @@ Usa char_hand_c_grip_v002 e HAND_REFERENCE.md. La sola presa C ha profondità 4.
 
 ## Mattoncini
 X/Y allineati alla griglia 8 mm. Larghezza esterna = numero stud * pitch - planar_clearance. Altezza del corpo 9.6 mm (brick) o 3.2 (plate), stud sopra. Posizionare i successivi livelli usando altezza corpo, non altezza complessiva incl. stud. Stud diametro 4.8 mm. Pivot centro inferiore. Fondo cavo quando visibile, elementi interni solo se utili; niente incastri fisicamente simulati senza richiesta. Accessori sulla stessa griglia con socket espliciti.
+
+## Confine libreria/personaggi
+Applica Standards/WORKFLOW.md. Il catalogo è esclusivamente tecnico; personaggi completi sono file autonomi non registrati. Append parti locali, non Link a file sorgente; copia dati/materiali per personalizzazioni.

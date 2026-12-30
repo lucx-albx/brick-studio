@@ -1,2 +1,7 @@
-# Libreria modulare
-Parts, Characters, Materials, Faces, Rigs, Animations ed Environments sono destinazioni dei master dopo approvazione. Staging contiene candidati ancora da verificare. CATALOG.json indica percorsi relativi alla root progetto, collection, tipo e stato. Non considerare una parte approved solo perché il file esiste. Non sovrascrivere un master; creare una versione nuova. Non usare vecchie quote da immagini se contrastano con Standards/geometry.json.
+# Assets
+- Parts: singoli componenti riutilizzabili, catalogati.
+- Rigs: skeleton, senza corpo, catalogati.
+- Animations: Action isolate, catalogate.
+- Characters: archivio PERSONALE di file autonomi; mai catalogati. Libero di rinominare/spostare fuori progetto.
+- Faces/Materials/Environments: contenitori futuri, niente automatismi di catalogazione.
+- CATALOG.json: solo libreria tecnica; valida con python Tools/catalog_audit.py.

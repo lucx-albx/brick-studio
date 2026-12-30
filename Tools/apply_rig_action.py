@@ -3,14 +3,14 @@ from pathlib import Path
 import json
 import bpy
 
-def apply_rig_action(project_root, armature, clip, *, set_timeline=False, allow_draft=False):
+def apply_rig_action(project_root, armature, clip, *, set_timeline=False, allow_draft=False, activate=True):
     root=Path(project_root).resolve()
     if isinstance(armature,str): armature=bpy.context.scene.objects.get(armature)
     if not armature or armature.type!="ARMATURE" or armature.name not in bpy.context.scene.objects:
         raise ValueError("Select exactly one armature in the current scene")
     if armature.get("rig_id")!="rig_brickstudio_adult_v001" or clip not in {"Walk","Run"}:
         raise ValueError("Only compatible adult v001 rig and Walk/Run v001 supported")
-    report=json.loads((root/"Assets/Rigs/Universal_v001/migration_report.json").read_text(encoding="utf-8"))
+    report=json.loads((root/"Assets/Rigs/Universal_v001/RigSpec.json").read_text(encoding="utf-8"))
     bones=armature.data.bones
     if {b.name for b in bones}!=set(report["rest_matrices"]): raise ValueError("Bone set differs")
     parents={"ROOT":None,"hips":"ROOT","torso":"hips","head":"torso","arm.L":"torso","hand.L":"arm.L","arm.R":"torso","hand.R":"arm.R","leg.L":"hips","leg.R":"hips"}
@@ -25,7 +25,8 @@ def apply_rig_action(project_root, armature, clip, *, set_timeline=False, allow_
     entry=next((x for x in catalog["assets"] if x["id"]==entryid),None)
     if not entry or (entry["status"]!="approved" and not (allow_draft and entry["status"] in {"draft","validated"})):
         raise ValueError("Action not approved/registered; use allow_draft only for QA")
-    path=root/"Assets/Animations/Adult"/f"{clip}_v001.blend"
+    path=(root/entry["file"]).resolve()
+    if entry.get("scope")!="action" or not path.is_relative_to(root/"Assets/Animations") or not path.is_file():raise ValueError("Invalid technical Action path")
     name=meta["action"]
     current=bpy.data.actions.get(name)
     if current and current.get("rig_id")!="rig_brickstudio_adult_v001":
@@ -37,6 +38,8 @@ def apply_rig_action(project_root, armature, clip, *, set_timeline=False, allow_
         current=dst.actions[0]
     slots=getattr(current,"slots",[])
     if len(slots)>1: raise ValueError("Expected one armature Action slot")
+    current.use_fake_user=True
+    if not activate:return current
     armature.animation_data_create()
     armature.animation_data.action=current
     if len(slots)==1 and hasattr(armature.animation_data,"action_slot"):

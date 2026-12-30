@@ -1,0 +1,21 @@
+{
+  "version": "v007",
+  "test_environment": "Blender 4.3.2; actual personal and Action files use Blender format 5.3. Actual 5.3 files preserved byte-for-byte; cannot open with 4.3.2.",
+  "technical_catalog": {
+    "entries": 17,
+    "missing": 0,
+    "unresolved_dependencies": 0,
+    "personal_records": 0,
+    "work_records": 0,
+    "rename_entire_characters_folder_test": "PASS"
+  },
+  "assembly": {
+    "adult": "PASS one actor, no audit warnings",
+    "child": "PASS one actor, no audit warnings",
+    "rig": "PASS 10 bones, 17 meshes",
+    "checkpoint": "PASS real base and working .blend"
+  },
+  "finalizer": "PASS save and reopen one rigged character, 17 meshes. Separate compatibility fixture with 4.3 Actions: Walk and Run embedded, reopened with entire Assets directory hidden. Actual user 5.3 Action bytes unchanged, need real local 5.3 test.",
+  "police": "Actual compressed BLENDER v0503 file present, 30 named mesh datablocks and POLICE_Adult_v001 object; no named Walk/Run Action datablocks detected; original QA images and report retained. Local reopen not possible due version. User to open/test locally.",
+  "personals": "Basic neutral and police byte-identical; animated Basic recovered byte-identically from previous approved animated template. No dependency from active library."
+}

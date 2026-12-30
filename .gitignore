@@ -11,6 +11,9 @@
 # Generazioni temporanee, test e QA di lavoro
 /Work/*
 !/Work/.gitkeep
+!/Work/Input/
+/Work/Input/*
+!/Work/Input/.gitkeep
 !/Work/Generated/
 /Work/Generated/*
 !/Work/Generated/.gitkeep
@@ -26,6 +29,7 @@
 /LEGO_Studio_Update_*.zip
 /LEGO_Studio_Template.zip
 /README_UPDATE_*.md
+/Archive/
 
 # Python
 __pycache__/
